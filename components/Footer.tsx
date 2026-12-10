@@ -58,7 +58,10 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
 
         <div className="xfoot-base mono">
-          <span>© 2026 RTP — Routine to Profit</span>
+          <span>
+            © 2026 RTP — Routine to Profit ·{" "}
+            <a href="/en/impressum">Impressum</a> · <a href="/en/privacy">{locale === "ru" ? "Конфиденциальность" : "Privacy"}</a>
+          </span>
           <span>{s.hero.eyebrow}</span>
         </div>
       </div>

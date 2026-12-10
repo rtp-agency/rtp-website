@@ -2,6 +2,12 @@
 const nextConfig = {
   reactStrictMode: true,
   experimental: { globalNotFound: true },
+  async redirects() {
+    return [
+      { source: "/impressum", destination: "/en/impressum", permanent: true },
+      { source: "/privacy", destination: "/en/privacy", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
